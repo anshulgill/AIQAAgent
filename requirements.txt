@@ -1,0 +1,8 @@
+playwright
+openai
+python-dotenv
+fastapi
+uvicorn
+google-generativeai
+python-multipart
+cryptography

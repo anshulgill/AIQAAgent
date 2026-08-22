@@ -1,0 +1,39 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+vault/*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+
+# Logs
+*.log
+
+# Local/generated runtime artifacts
+reports/
+reviews/
+screenshots/
+uploads/
+journeys/
+localuncle-setup/playwright-report/
+localuncle-setup/test-results/
+
+# Local Codex/session metadata
+.agents/
+.history/
+.codex/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
